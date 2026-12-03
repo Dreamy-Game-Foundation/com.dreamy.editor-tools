@@ -1,5 +1,23 @@
 # Dreamy Editor Tools
 
+<!-- DREAMY-QUICKSTART:START -->
+## Dùng nhanh
+
+Bản đồ API đọc từ source; xem signature tại file được dẫn trước khi gọi. Các thao tác dưới đây không thay thế hướng dẫn tích hợp hoặc bằng chứng runtime.
+
+- [`DreamyScreenshotWindow.Open`](Editor/Capture/DreamyScreenshotWindow.cs)
+- [`DreamyScreenshotWindow.CaptureQuick`](Editor/Capture/DreamyScreenshotWindow.cs)
+- [`DreamyScreenshotWindow.OpenCaptureFolder`](Editor/Capture/DreamyScreenshotWindow.cs)
+- [`DreamyBuildToolsWindow.Open`](Editor/Build/DreamyBuildToolsWindow.cs)
+- [`DreamyBuildToolsWindow.BuildCurrentTarget`](Editor/Build/DreamyBuildToolsWindow.cs)
+
+**Asmdef:** `Dreamy.EditorTools.Editor`.
+
+**Dependency:** `com.unity.nuget.newtonsoft-json` ≥ 3.2.1, `com.unity.modules.screencapture` ≥ 1.0.0, `com.unity.modules.imageconversion` ≥ 1.0.0.
+
+Cài dependency trước khi import sample. Khởi tạo tại composition root, truyền dependency xuống consumer; owner giải phóng subscription/tác vụ/handle khi kết thúc. Đọc README đầy đủ để chọn integration/sample đúng owner.
+<!-- DREAMY-QUICKSTART:END -->
+
 Package thuộc Dreamy Game Studio. Hướng dẫn dưới đây mô tả cấu trúc, cách cài vào project và tích hợp ở root/scene.
 
 ## Cài package
